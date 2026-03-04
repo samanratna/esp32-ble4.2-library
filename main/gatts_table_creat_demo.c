@@ -163,7 +163,7 @@ static struct gatts_profile_inst heart_rate_profile_tab[PROFILE_NUM] = {
 
 /* Service */
 static const uint16_t GATTS_SERVICE_UUID_TEST      = 0x00FF;
-static const uint16_t GATTS_CHAR_UUID_TEST_A       = 0xFF01;
+static const uint16_t GATTS_CHAR_UUID_TEST_A       = 0xFF01;        // Only this is being used as of now
 static const uint16_t GATTS_CHAR_UUID_TEST_B       = 0xFF02;
 static const uint16_t GATTS_CHAR_UUID_TEST_C       = 0xFF03;
 
@@ -410,28 +410,28 @@ static void gatts_profile_event_handler(esp_gatts_cb_event_t event, esp_gatt_if_
                     // Add necessary logic for each individual input
                     switch (joystick_input) {
                         case 'U':
-                            ESP_LOGI(GATTS_TABLE_TAG, "Joystick moved Up");
+                            ESP_LOGE(GATTS_TABLE_TAG, "Joystick moved Up");
                             break;
                         case 'D':
-                            ESP_LOGI(GATTS_TABLE_TAG, "Joystick moved Down");
+                            ESP_LOGE(GATTS_TABLE_TAG, "Joystick moved Down");
                             break;
                         case 'L':
-                            ESP_LOGI(GATTS_TABLE_TAG, "Joystick moved Left");
+                            ESP_LOGE(GATTS_TABLE_TAG, "Joystick moved Left");
                             break;
                         case 'R':
-                            ESP_LOGI(GATTS_TABLE_TAG, "Joystick moved Right");
+                            ESP_LOGE(GATTS_TABLE_TAG, "Joystick moved Right");
                             break;
                         case 'X':
-                            ESP_LOGI(GATTS_TABLE_TAG, "Joystick Control button 1");
+                            ESP_LOGE(GATTS_TABLE_TAG, "Joystick Control button 1");
                             break;
                         case 'Y':
-                            ESP_LOGI(GATTS_TABLE_TAG, "Joystick Control button 2");
+                            ESP_LOGE(GATTS_TABLE_TAG, "Joystick Control button 2");
                             break;
                         case 'Z':
-                            ESP_LOGI(GATTS_TABLE_TAG, "Joystick Control button 3");
+                            ESP_LOGE(GATTS_TABLE_TAG, "Joystick Control button 3");
                             break;
                         default:
-                            ESP_LOGI(GATTS_TABLE_TAG, "Unknown joystick input");
+                            ESP_LOGE(GATTS_TABLE_TAG, "Unknown joystick input");
                     }
                 }
                 
