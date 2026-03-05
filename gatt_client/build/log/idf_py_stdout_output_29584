@@ -1,0 +1,103 @@
+for dynamic allocatiESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0xb (SPI_FAST_FLASH_BOOT)
+Saved PC:0x40048841
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2810,len:0x1564
+load:0x403c8700,len:0x4
+load:0x403c8704,len:0xd24
+load:0x403cb700,len:0x2ed4
+entry 0x403c8928
+[0;32mI (26) boot: ESP-IDF v5.4.3 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  4 2026 22:34:46[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (27) boot: chip revision: v0.2[0m
+[0;32mI (30) boot: efuse block revision: v1.3[0m
+[0;32mI (33) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (37) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3c080020 size=1f6cch (128716) map[0m
+[0;32mI (111) esp_image: segment 1: paddr=0002f6f4 vaddr=3fc98200 size=00924h (  2340) load[0m
+[0;32mI (112) esp_image: segment 2: paddr=00030020 vaddr=42000020 size=71840h (464960) map[0m
+[0;32mI (197) esp_image: segment 3: paddr=000a1868 vaddr=3fc98b24 size=03484h ( 13444) load[0m
+[0;32mI (200) esp_image: segment 4: paddr=000a4cf4 vaddr=40374000 size=1419ch ( 82332) load[0m
+[0;32mI (218) esp_image: segment 5: paddr=000b8e98 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (227) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (227) boot: Disabling RNG early entropy source...[0m
+[0;32mI (237) cpu_start: Multicore app[0m
+[0;32mI (246) cpu_start: Pro cpu start user code[0m
+[0;32mI (246) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (246) app_init: Application information:[0m
+[0;32mI (246) app_init: Project name:     gatt_client_demo[0m
+[0;32mI (251) app_init: App version:      1[0m
+[0;32mI (254) app_init: Compile time:     Mar  4 2026 22:34:10[0m
+[0;32mI (259) app_init: ELF file SHA256:  f3ad9ac5c...[0m
+[0;32mI (264) app_init: ESP-IDF:          v5.4.3[0m
+[0;32mI (267) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (271) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (275) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (279) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (285) heap_init: At 3FC9FCA0 len 00049A70 (294 KiB): RAM[0m
+[0;32mI (290) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (296) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (301) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (307) spi_flash: detected chip: boya[0m
+[0;32mI (310) spi_flash: flash io: dio[0m
+[0;33mW (312) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (325) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (331) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (338) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (342) coexist: coexist rom version e7ae62f[0m
+[0;32mI (346) main_task: Started on CPU0[0m
+[0;32mI (356) main_task: Calling app_main()[0m
+[0;32mI (366) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (366) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (366) BLE_INIT: Feature Config, ADV:1, BLE_50:0, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (376) BLE_INIT: Bluetooth MAC: 80:b5:4e:d9:be:0e[0m
+[0;32mI (376) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (436) GATTC_DEMO: GATT client register, status 0, app_id 0, gattc_if 3[0m
+[0;32mI (446) GATTC_DEMO: Scanning start successfully[0m
+[0;32mI (446) main_task: Returned from app_main()[0m
+[0;32mI (506) GATTC_DEMO: Scan result, device be:28:ee:00:08:d9, name len 14[0m
+[0;32mI (506) GATTC_DEMO: MELK-OC21   D9[0m
+[0;32mI (506) GATTC_DEMO: Scan result, device d5:5f:62:ce:2e:4b, name len 0[0m
+[0;32mI (516) GATTC_DEMO: Scan result, device ec:81:93:2b:aa:6a, name len 0[0m
+[0;32mI (546) GATTC_DEMO: Scan result, device 3f:32:59:50:a6:39, name len 0[0m
+[0;32mI (566) GATTC_DEMO: Scan result, device 4f:cd:dc:51:74:ee, name len 0[0m
+[0;32mI (566) GATTC_DEMO: Scan result, device be:28:ee:00:08:d9, name len 14[0m
+[0;32mI (566) GATTC_DEMO: MELK-OC21   D9[0m
+[0;32mI (596) GATTC_DEMO: Scan result, device c6:65:16:d2:6e:66, name len 16[0m
+[0;32mI (596) GATTC_DEMO: ENVY 5000 series[0m
+[0;32mI (606) GATTC_DEMO: Scan result, device 65:00:ed:ca:53:5e, name len 0[0m
+[0;32mI (606) GATTC_DEMO: Scan result, device 20:aa:e8:49:d9:76, name len 0[0m
+[0;32mI (606) GATTC_DEMO: Scan result, device 69:09:88:c7:39:d3, name len 0[0m
+[0;32mI (616) GATTC_DEMO: Scan result, device 7d:00:56:a6:77:81, name len 0[0m
+[0;32mI (626) GATTC_DEMO: Scan result, device 20:6e:f1:87:a3:2a, name len 6[0m
+[0;32mI (626) GATTC_DEMO: Tetris[0m
+[0;32mI (636) GATTC_DEMO: Device found Tetris[0m
+[0;32mI (636) GATTC_DEMO: Connect to the remote device[0m
+[0;32mI (646) GATTC_DEMO: Scanning stop successfully[0m
+[0;32mI (716) GATTC_DEMO: Connected, conn_id 0, remote 20:6e:f1:87:a3:2a[0m
+[0;32mI (716) GATTC_DEMO: Open successfully, MTU 23[0m
+[0;32mI (746) GATTC_DEMO: Packet length update, status 0, rx 251, tx 251[0m
+[0;32mI (1046) GATTC_DEMO: Connection params update, status 0, conn_int 32, latency 0, timeout 400[0m
+[0;32mI (1776) GATTC_DEMO: Service discover complete, conn_id 0[0m
+[0;32mI (1776) GATTC_DEMO: Service search result, conn_id = 0, is primary service 1[0m
+[0;32mI (1776) GATTC_DEMO: start handle 40, end handle 65535, current handle value 40[0m
+[0;32mI (1786) GATTC_DEMO: Service found[0m
+[0;32mI (1786) GATTC_DEMO: UUID16: ff[0m
+[0;32mI (1786) GATTC_DEMO: Get service information from remote device[0m
+[0;32mI (1796) GATTC_DEMO: Service search complete[0m
+[1;31mE (1796) GATTC_DEMO: the number of characteristics in the service: 3[0m
+[0;32mI (1806) GATTC_DEMO: Notification register successfully[0m
+[0;32mI (1856) GATTC_DEMO: MTU exchange, status 0, MTU 500[0m
+[0;32mI (2016) GATTC_DEMO: Descriptor write successfully[0m
+[0;32mI (2096) GATTC_DEMO: Characteristic write successfully[0m

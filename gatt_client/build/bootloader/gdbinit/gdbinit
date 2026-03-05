@@ -1,0 +1,2 @@
+source /Users/helloworld/esp/gatt_client/build/bootloader/gdbinit/symbols
+source /Users/helloworld/esp/gatt_client/build/bootloader/gdbinit/connect

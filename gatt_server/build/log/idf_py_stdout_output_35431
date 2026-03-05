@@ -1,0 +1,770 @@
+[1/11] Performing build step for 'bootloader'
+[1/1] cd /Users/helloworld/esp/esp32-ble4.2-library/build/bootloader/esp-idf/esptool_py && /Users/helloworld/.espressif/python_env/idf5.4_py3.12_env/bin/python /Users/helloworld/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /Users/helloworld/esp/esp32-ble4.2-library/build/bootloader/bootloader.bin
+Bootloader binary size 0x51c0 bytes. 0x2e40 bytes (36%) free.
+[2/11] No install step for 'bootloader'
+[3/11] Completed 'bootloader'
+[4/11] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj
+FAILED: [code=1] esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj 
+/Users/helloworld/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20250730/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc -DESP_PLATFORM -DIDF_VER=\"v5.4.3\" -DMBEDTLS_CONFIG_FILE=\"mbedtls/esp_config.h\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -DUNITY_INCLUDE_CONFIG_H -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -I/Users/helloworld/esp/esp32-ble4.2-library/build/config -I/Users/helloworld/esp/esp32-ble4.2-library/main -I/Users/helloworld/esp/esp32-ble4.2-library/ble -I/Users/helloworld/esp/esp-idf/components/newlib/platform_include -I/Users/helloworld/esp/esp-idf/components/freertos/config/include -I/Users/helloworld/esp/esp-idf/components/freertos/config/include/freertos -I/Users/helloworld/esp/esp-idf/components/freertos/config/xtensa/include -I/Users/helloworld/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include -I/Users/helloworld/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include -I/Users/helloworld/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos -I/Users/helloworld/esp/esp-idf/components/freertos/esp_additions/include -I/Users/helloworld/esp/esp-idf/components/esp_hw_support/include -I/Users/helloworld/esp/esp-idf/components/esp_hw_support/include/soc -I/Users/helloworld/esp/esp-idf/components/esp_hw_support/include/soc/esp32s3 -I/Users/helloworld/esp/esp-idf/components/esp_hw_support/dma/include -I/Users/helloworld/esp/esp-idf/components/esp_hw_support/ldo/include -I/Users/helloworld/esp/esp-idf/components/esp_hw_support/debug_probe/include -I/Users/helloworld/esp/esp-idf/components/esp_hw_support/port/esp32s3/. -I/Users/helloworld/esp/esp-idf/components/esp_hw_support/port/esp32s3/include -I/Users/helloworld/esp/esp-idf/components/heap/include -I/Users/helloworld/esp/esp-idf/components/heap/tlsf -I/Users/helloworld/esp/esp-idf/components/log/include -I/Users/helloworld/esp/esp-idf/components/soc/include -I/Users/helloworld/esp/esp-idf/components/soc/esp32s3 -I/Users/helloworld/esp/esp-idf/components/soc/esp32s3/include -I/Users/helloworld/esp/esp-idf/components/soc/esp32s3/register -I/Users/helloworld/esp/esp-idf/components/hal/platform_port/include -I/Users/helloworld/esp/esp-idf/components/hal/esp32s3/include -I/Users/helloworld/esp/esp-idf/components/hal/include -I/Users/helloworld/esp/esp-idf/components/esp_rom/include -I/Users/helloworld/esp/esp-idf/components/esp_rom/esp32s3/include -I/Users/helloworld/esp/esp-idf/components/esp_rom/esp32s3/include/esp32s3 -I/Users/helloworld/esp/esp-idf/components/esp_rom/esp32s3 -I/Users/helloworld/esp/esp-idf/components/esp_common/include -I/Users/helloworld/esp/esp-idf/components/esp_system/include -I/Users/helloworld/esp/esp-idf/components/esp_system/port/soc -I/Users/helloworld/esp/esp-idf/components/esp_system/port/include/private -I/Users/helloworld/esp/esp-idf/components/xtensa/esp32s3/include -I/Users/helloworld/esp/esp-idf/components/xtensa/include -I/Users/helloworld/esp/esp-idf/components/xtensa/deprecated_include -I/Users/helloworld/esp/esp-idf/components/lwip/include -I/Users/helloworld/esp/esp-idf/components/lwip/include/apps -I/Users/helloworld/esp/esp-idf/components/lwip/include/apps/sntp -I/Users/helloworld/esp/esp-idf/components/lwip/lwip/src/include -I/Users/helloworld/esp/esp-idf/components/lwip/port/include -I/Users/helloworld/esp/esp-idf/components/lwip/port/freertos/include -I/Users/helloworld/esp/esp-idf/components/lwip/port/esp32xx/include -I/Users/helloworld/esp/esp-idf/components/lwip/port/esp32xx/include/arch -I/Users/helloworld/esp/esp-idf/components/lwip/port/esp32xx/include/sys -I/Users/helloworld/esp/esp-idf/components/esp_driver_gpio/include -I/Users/helloworld/esp/esp-idf/components/esp_pm/include -I/Users/helloworld/esp/esp-idf/components/mbedtls/port/include -I/Users/helloworld/esp/esp-idf/components/mbedtls/mbedtls/include -I/Users/helloworld/esp/esp-idf/components/mbedtls/mbedtls/library -I/Users/helloworld/esp/esp-idf/components/mbedtls/esp_crt_bundle/include -I/Users/helloworld/esp/esp-idf/components/mbedtls/mbedtls/3rdparty/everest/include -I/Users/helloworld/esp/esp-idf/components/mbedtls/mbedtls/3rdparty/p256-m -I/Users/helloworld/esp/esp-idf/components/mbedtls/mbedtls/3rdparty/p256-m/p256-m -I/Users/helloworld/esp/esp-idf/components/esp_app_format/include -I/Users/helloworld/esp/esp-idf/components/esp_bootloader_format/include -I/Users/helloworld/esp/esp-idf/components/app_update/include -I/Users/helloworld/esp/esp-idf/components/bootloader_support/include -I/Users/helloworld/esp/esp-idf/components/bootloader_support/bootloader_flash/include -I/Users/helloworld/esp/esp-idf/components/esp_partition/include -I/Users/helloworld/esp/esp-idf/components/efuse/include -I/Users/helloworld/esp/esp-idf/components/efuse/esp32s3/include -I/Users/helloworld/esp/esp-idf/components/esp_mm/include -I/Users/helloworld/esp/esp-idf/components/spi_flash/include -I/Users/helloworld/esp/esp-idf/components/esp_security/include -I/Users/helloworld/esp/esp-idf/components/pthread/include -I/Users/helloworld/esp/esp-idf/components/esp_timer/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_gptimer/include -I/Users/helloworld/esp/esp-idf/components/esp_ringbuf/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_uart/include -I/Users/helloworld/esp/esp-idf/components/vfs/include -I/Users/helloworld/esp/esp-idf/components/app_trace/include -I/Users/helloworld/esp/esp-idf/components/esp_event/include -I/Users/helloworld/esp/esp-idf/components/nvs_flash/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_pcnt/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_spi/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_mcpwm/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_ana_cmpr/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_i2s/include -I/Users/helloworld/esp/esp-idf/components/sdmmc/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_sdmmc/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_sdspi/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_sdio/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_dac/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_rmt/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_tsens/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_sdm/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_i2c/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_ledc/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_parlio/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_usb_serial_jtag/include -I/Users/helloworld/esp/esp-idf/components/driver/deprecated -I/Users/helloworld/esp/esp-idf/components/driver/i2c/include -I/Users/helloworld/esp/esp-idf/components/driver/touch_sensor/include -I/Users/helloworld/esp/esp-idf/components/driver/twai/include -I/Users/helloworld/esp/esp-idf/components/driver/touch_sensor/esp32s3/include -I/Users/helloworld/esp/esp-idf/components/esp_phy/include -I/Users/helloworld/esp/esp-idf/components/esp_phy/esp32s3/include -I/Users/helloworld/esp/esp-idf/components/esp_vfs_console/include -I/Users/helloworld/esp/esp-idf/components/esp_netif/include -I/Users/helloworld/esp/esp-idf/components/wpa_supplicant/include -I/Users/helloworld/esp/esp-idf/components/wpa_supplicant/port/include -I/Users/helloworld/esp/esp-idf/components/wpa_supplicant/esp_supplicant/include -I/Users/helloworld/esp/esp-idf/components/esp_coex/include -I/Users/helloworld/esp/esp-idf/components/esp_wifi/include -I/Users/helloworld/esp/esp-idf/components/esp_wifi/include/local -I/Users/helloworld/esp/esp-idf/components/esp_wifi/wifi_apps/include -I/Users/helloworld/esp/esp-idf/components/esp_wifi/wifi_apps/nan_app/include -I/Users/helloworld/esp/esp-idf/components/esp_gdbstub/include -I/Users/helloworld/esp/esp-idf/components/bt/include/esp32c3/include -I/Users/helloworld/esp/esp-idf/components/bt/common/osi/include -I/Users/helloworld/esp/esp-idf/components/bt/common/api/include/api -I/Users/helloworld/esp/esp-idf/components/bt/common/btc/profile/esp/blufi/include -I/Users/helloworld/esp/esp-idf/components/bt/common/btc/profile/esp/include -I/Users/helloworld/esp/esp-idf/components/bt/common/hci_log/include -I/Users/helloworld/esp/esp-idf/components/bt/common/ble_log/include -I/Users/helloworld/esp/esp-idf/components/bt/host/bluedroid/api/include/api -I/Users/helloworld/esp/esp-idf/components/bt/common/tinycrypt/include -I/Users/helloworld/esp/esp-idf/components/bt/common/tinycrypt/port -I/Users/helloworld/esp/esp-idf/components/unity/include -I/Users/helloworld/esp/esp-idf/components/unity/unity/src -I/Users/helloworld/esp/esp-idf/components/cmock/CMock/src -I/Users/helloworld/esp/esp-idf/components/console -I/Users/helloworld/esp/esp-idf/components/http_parser -I/Users/helloworld/esp/esp-idf/components/esp-tls -I/Users/helloworld/esp/esp-idf/components/esp-tls/esp-tls-crypto -I/Users/helloworld/esp/esp-idf/components/esp_adc/include -I/Users/helloworld/esp/esp-idf/components/esp_adc/interface -I/Users/helloworld/esp/esp-idf/components/esp_adc/esp32s3/include -I/Users/helloworld/esp/esp-idf/components/esp_adc/deprecated/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_isp/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_cam/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_cam/interface -I/Users/helloworld/esp/esp-idf/components/esp_driver_cam/dvp/include -I/Users/helloworld/esp/esp-idf/components/esp_psram/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_jpeg/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_ppa/include -I/Users/helloworld/esp/esp-idf/components/esp_eth/include -I/Users/helloworld/esp/esp-idf/components/esp_hid/include -I/Users/helloworld/esp/esp-idf/components/tcp_transport/include -I/Users/helloworld/esp/esp-idf/components/esp_http_client/include -I/Users/helloworld/esp/esp-idf/components/esp_http_server/include -I/Users/helloworld/esp/esp-idf/components/esp_https_ota/include -I/Users/helloworld/esp/esp-idf/components/esp_https_server/include -I/Users/helloworld/esp/esp-idf/components/esp_lcd/include -I/Users/helloworld/esp/esp-idf/components/esp_lcd/interface -I/Users/helloworld/esp/esp-idf/components/esp_lcd/rgb/include -I/Users/helloworld/esp/esp-idf/components/protobuf-c/protobuf-c -I/Users/helloworld/esp/esp-idf/components/protocomm/include/common -I/Users/helloworld/esp/esp-idf/components/protocomm/include/security -I/Users/helloworld/esp/esp-idf/components/protocomm/include/transports -I/Users/helloworld/esp/esp-idf/components/protocomm/include/crypto/srp6a -I/Users/helloworld/esp/esp-idf/components/protocomm/proto-c -I/Users/helloworld/esp/esp-idf/components/esp_local_ctrl/include -I/Users/helloworld/esp/esp-idf/components/espcoredump/include -I/Users/helloworld/esp/esp-idf/components/espcoredump/include/port/xtensa -I/Users/helloworld/esp/esp-idf/components/wear_levelling/include -I/Users/helloworld/esp/esp-idf/components/fatfs/diskio -I/Users/helloworld/esp/esp-idf/components/fatfs/src -I/Users/helloworld/esp/esp-idf/components/fatfs/vfs -I/Users/helloworld/esp/esp-idf/components/idf_test/include -I/Users/helloworld/esp/esp-idf/components/idf_test/include/esp32s3 -I/Users/helloworld/esp/esp-idf/components/ieee802154/include -I/Users/helloworld/esp/esp-idf/components/json/cJSON -I/Users/helloworld/esp/esp-idf/components/mqtt/esp-mqtt/include -I/Users/helloworld/esp/esp-idf/components/nvs_sec_provider/include -I/Users/helloworld/esp/esp-idf/components/perfmon/include -I/Users/helloworld/esp/esp-idf/components/rt/include -I/Users/helloworld/esp/esp-idf/components/spiffs/include -I/Users/helloworld/esp/esp-idf/components/touch_element/include -I/Users/helloworld/esp/esp-idf/components/usb/include -I/Users/helloworld/esp/esp-idf/components/wifi_provisioning/include -mlongcalls  -fno-builtin-memcpy -fno-builtin-memset -fno-builtin-bzero -fno-builtin-stpcpy -fno-builtin-strncpy -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror=all -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-error=extra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -Og -fno-shrink-wrap -fmacro-prefix-map=/Users/helloworld/esp/esp32-ble4.2-library=. -fmacro-prefix-map=/Users/helloworld/esp/esp-idf=/IDF -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -std=gnu17 -Wno-old-style-declaration -MD -MT esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj -MF esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj.d -o esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj -c /Users/helloworld/esp/esp32-ble4.2-library/main/main.c
+In file included from /Users/helloworld/esp/esp32-ble4.2-library/main/main.h:13,
+                 from /Users/helloworld/esp/esp32-ble4.2-library/main/main.c:1:
+/Users/helloworld/esp/esp32-ble4.2-library/main/main.c: In function 'app_main':
+/Users/helloworld/esp/esp32-ble4.2-library/main/main.c:20:18: error: 'GATTS_TABLE_TAG' undeclared (first use in this function)
+   20 |         ESP_LOGE(GATTS_TABLE_TAG, "%s enable controller failed: %s", __func__, esp_err_to_name(ret));
+      |                  ^~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp-idf/components/log/include/esp_log.h:182:81: note: in definition of macro 'ESP_LOG_LEVEL'
+  182 |         if (level==ESP_LOG_ERROR )          { esp_log_write(ESP_LOG_ERROR,      tag, LOG_FORMAT(E, format), esp_log_timestamp(), tag, ##__VA_ARGS__); } \
+      |                                                                                 ^~~
+/Users/helloworld/esp/esp-idf/components/log/include/esp_log.h:112:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  112 | #define ESP_LOGE( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_ERROR,   tag, format, ##__VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/main/main.c:20:9: note: in expansion of macro 'ESP_LOGE'
+   20 |         ESP_LOGE(GATTS_TABLE_TAG, "%s enable controller failed: %s", __func__, esp_err_to_name(ret));
+      |         ^~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/main/main.c:20:18: note: each undeclared identifier is reported only once for each function it appears in
+   20 |         ESP_LOGE(GATTS_TABLE_TAG, "%s enable controller failed: %s", __func__, esp_err_to_name(ret));
+      |                  ^~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp-idf/components/log/include/esp_log.h:182:81: note: in definition of macro 'ESP_LOG_LEVEL'
+  182 |         if (level==ESP_LOG_ERROR )          { esp_log_write(ESP_LOG_ERROR,      tag, LOG_FORMAT(E, format), esp_log_timestamp(), tag, ##__VA_ARGS__); } \
+      |                                                                                 ^~~
+/Users/helloworld/esp/esp-idf/components/log/include/esp_log.h:112:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  112 | #define ESP_LOGE( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_ERROR,   tag, format, ##__VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/main/main.c:20:9: note: in expansion of macro 'ESP_LOGE'
+   20 |         ESP_LOGE(GATTS_TABLE_TAG, "%s enable controller failed: %s", __func__, esp_err_to_name(ret));
+      |         ^~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/main/main.c:42:43: error: 'gatts_event_handler' undeclared (first use in this function)
+   42 |     ret = esp_ble_gatts_register_callback(gatts_event_handler);
+      |                                           ^~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/main/main.c:48:41: error: 'gap_event_handler' undeclared (first use in this function)
+   48 |     ret = esp_ble_gap_register_callback(gap_event_handler);
+      |                                         ^~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/main/main.c:54:38: error: 'ESP_APP_ID' undeclared (first use in this function); did you mean 'ESP_APP_ID_MAX'?
+   54 |     ret = esp_ble_gatts_app_register(ESP_APP_ID);
+      |                                      ^~~~~~~~~~
+      |                                      ESP_APP_ID_MAX
+[5/11] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/ble/ble.c.obj
+FAILED: [code=1] esp-idf/main/CMakeFiles/__idf_main.dir/__/ble/ble.c.obj 
+/Users/helloworld/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20250730/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc -DESP_PLATFORM -DIDF_VER=\"v5.4.3\" -DMBEDTLS_CONFIG_FILE=\"mbedtls/esp_config.h\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -DUNITY_INCLUDE_CONFIG_H -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -I/Users/helloworld/esp/esp32-ble4.2-library/build/config -I/Users/helloworld/esp/esp32-ble4.2-library/main -I/Users/helloworld/esp/esp32-ble4.2-library/ble -I/Users/helloworld/esp/esp-idf/components/newlib/platform_include -I/Users/helloworld/esp/esp-idf/components/freertos/config/include -I/Users/helloworld/esp/esp-idf/components/freertos/config/include/freertos -I/Users/helloworld/esp/esp-idf/components/freertos/config/xtensa/include -I/Users/helloworld/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include -I/Users/helloworld/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include -I/Users/helloworld/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos -I/Users/helloworld/esp/esp-idf/components/freertos/esp_additions/include -I/Users/helloworld/esp/esp-idf/components/esp_hw_support/include -I/Users/helloworld/esp/esp-idf/components/esp_hw_support/include/soc -I/Users/helloworld/esp/esp-idf/components/esp_hw_support/include/soc/esp32s3 -I/Users/helloworld/esp/esp-idf/components/esp_hw_support/dma/include -I/Users/helloworld/esp/esp-idf/components/esp_hw_support/ldo/include -I/Users/helloworld/esp/esp-idf/components/esp_hw_support/debug_probe/include -I/Users/helloworld/esp/esp-idf/components/esp_hw_support/port/esp32s3/. -I/Users/helloworld/esp/esp-idf/components/esp_hw_support/port/esp32s3/include -I/Users/helloworld/esp/esp-idf/components/heap/include -I/Users/helloworld/esp/esp-idf/components/heap/tlsf -I/Users/helloworld/esp/esp-idf/components/log/include -I/Users/helloworld/esp/esp-idf/components/soc/include -I/Users/helloworld/esp/esp-idf/components/soc/esp32s3 -I/Users/helloworld/esp/esp-idf/components/soc/esp32s3/include -I/Users/helloworld/esp/esp-idf/components/soc/esp32s3/register -I/Users/helloworld/esp/esp-idf/components/hal/platform_port/include -I/Users/helloworld/esp/esp-idf/components/hal/esp32s3/include -I/Users/helloworld/esp/esp-idf/components/hal/include -I/Users/helloworld/esp/esp-idf/components/esp_rom/include -I/Users/helloworld/esp/esp-idf/components/esp_rom/esp32s3/include -I/Users/helloworld/esp/esp-idf/components/esp_rom/esp32s3/include/esp32s3 -I/Users/helloworld/esp/esp-idf/components/esp_rom/esp32s3 -I/Users/helloworld/esp/esp-idf/components/esp_common/include -I/Users/helloworld/esp/esp-idf/components/esp_system/include -I/Users/helloworld/esp/esp-idf/components/esp_system/port/soc -I/Users/helloworld/esp/esp-idf/components/esp_system/port/include/private -I/Users/helloworld/esp/esp-idf/components/xtensa/esp32s3/include -I/Users/helloworld/esp/esp-idf/components/xtensa/include -I/Users/helloworld/esp/esp-idf/components/xtensa/deprecated_include -I/Users/helloworld/esp/esp-idf/components/lwip/include -I/Users/helloworld/esp/esp-idf/components/lwip/include/apps -I/Users/helloworld/esp/esp-idf/components/lwip/include/apps/sntp -I/Users/helloworld/esp/esp-idf/components/lwip/lwip/src/include -I/Users/helloworld/esp/esp-idf/components/lwip/port/include -I/Users/helloworld/esp/esp-idf/components/lwip/port/freertos/include -I/Users/helloworld/esp/esp-idf/components/lwip/port/esp32xx/include -I/Users/helloworld/esp/esp-idf/components/lwip/port/esp32xx/include/arch -I/Users/helloworld/esp/esp-idf/components/lwip/port/esp32xx/include/sys -I/Users/helloworld/esp/esp-idf/components/esp_driver_gpio/include -I/Users/helloworld/esp/esp-idf/components/esp_pm/include -I/Users/helloworld/esp/esp-idf/components/mbedtls/port/include -I/Users/helloworld/esp/esp-idf/components/mbedtls/mbedtls/include -I/Users/helloworld/esp/esp-idf/components/mbedtls/mbedtls/library -I/Users/helloworld/esp/esp-idf/components/mbedtls/esp_crt_bundle/include -I/Users/helloworld/esp/esp-idf/components/mbedtls/mbedtls/3rdparty/everest/include -I/Users/helloworld/esp/esp-idf/components/mbedtls/mbedtls/3rdparty/p256-m -I/Users/helloworld/esp/esp-idf/components/mbedtls/mbedtls/3rdparty/p256-m/p256-m -I/Users/helloworld/esp/esp-idf/components/esp_app_format/include -I/Users/helloworld/esp/esp-idf/components/esp_bootloader_format/include -I/Users/helloworld/esp/esp-idf/components/app_update/include -I/Users/helloworld/esp/esp-idf/components/bootloader_support/include -I/Users/helloworld/esp/esp-idf/components/bootloader_support/bootloader_flash/include -I/Users/helloworld/esp/esp-idf/components/esp_partition/include -I/Users/helloworld/esp/esp-idf/components/efuse/include -I/Users/helloworld/esp/esp-idf/components/efuse/esp32s3/include -I/Users/helloworld/esp/esp-idf/components/esp_mm/include -I/Users/helloworld/esp/esp-idf/components/spi_flash/include -I/Users/helloworld/esp/esp-idf/components/esp_security/include -I/Users/helloworld/esp/esp-idf/components/pthread/include -I/Users/helloworld/esp/esp-idf/components/esp_timer/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_gptimer/include -I/Users/helloworld/esp/esp-idf/components/esp_ringbuf/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_uart/include -I/Users/helloworld/esp/esp-idf/components/vfs/include -I/Users/helloworld/esp/esp-idf/components/app_trace/include -I/Users/helloworld/esp/esp-idf/components/esp_event/include -I/Users/helloworld/esp/esp-idf/components/nvs_flash/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_pcnt/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_spi/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_mcpwm/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_ana_cmpr/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_i2s/include -I/Users/helloworld/esp/esp-idf/components/sdmmc/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_sdmmc/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_sdspi/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_sdio/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_dac/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_rmt/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_tsens/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_sdm/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_i2c/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_ledc/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_parlio/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_usb_serial_jtag/include -I/Users/helloworld/esp/esp-idf/components/driver/deprecated -I/Users/helloworld/esp/esp-idf/components/driver/i2c/include -I/Users/helloworld/esp/esp-idf/components/driver/touch_sensor/include -I/Users/helloworld/esp/esp-idf/components/driver/twai/include -I/Users/helloworld/esp/esp-idf/components/driver/touch_sensor/esp32s3/include -I/Users/helloworld/esp/esp-idf/components/esp_phy/include -I/Users/helloworld/esp/esp-idf/components/esp_phy/esp32s3/include -I/Users/helloworld/esp/esp-idf/components/esp_vfs_console/include -I/Users/helloworld/esp/esp-idf/components/esp_netif/include -I/Users/helloworld/esp/esp-idf/components/wpa_supplicant/include -I/Users/helloworld/esp/esp-idf/components/wpa_supplicant/port/include -I/Users/helloworld/esp/esp-idf/components/wpa_supplicant/esp_supplicant/include -I/Users/helloworld/esp/esp-idf/components/esp_coex/include -I/Users/helloworld/esp/esp-idf/components/esp_wifi/include -I/Users/helloworld/esp/esp-idf/components/esp_wifi/include/local -I/Users/helloworld/esp/esp-idf/components/esp_wifi/wifi_apps/include -I/Users/helloworld/esp/esp-idf/components/esp_wifi/wifi_apps/nan_app/include -I/Users/helloworld/esp/esp-idf/components/esp_gdbstub/include -I/Users/helloworld/esp/esp-idf/components/bt/include/esp32c3/include -I/Users/helloworld/esp/esp-idf/components/bt/common/osi/include -I/Users/helloworld/esp/esp-idf/components/bt/common/api/include/api -I/Users/helloworld/esp/esp-idf/components/bt/common/btc/profile/esp/blufi/include -I/Users/helloworld/esp/esp-idf/components/bt/common/btc/profile/esp/include -I/Users/helloworld/esp/esp-idf/components/bt/common/hci_log/include -I/Users/helloworld/esp/esp-idf/components/bt/common/ble_log/include -I/Users/helloworld/esp/esp-idf/components/bt/host/bluedroid/api/include/api -I/Users/helloworld/esp/esp-idf/components/bt/common/tinycrypt/include -I/Users/helloworld/esp/esp-idf/components/bt/common/tinycrypt/port -I/Users/helloworld/esp/esp-idf/components/unity/include -I/Users/helloworld/esp/esp-idf/components/unity/unity/src -I/Users/helloworld/esp/esp-idf/components/cmock/CMock/src -I/Users/helloworld/esp/esp-idf/components/console -I/Users/helloworld/esp/esp-idf/components/http_parser -I/Users/helloworld/esp/esp-idf/components/esp-tls -I/Users/helloworld/esp/esp-idf/components/esp-tls/esp-tls-crypto -I/Users/helloworld/esp/esp-idf/components/esp_adc/include -I/Users/helloworld/esp/esp-idf/components/esp_adc/interface -I/Users/helloworld/esp/esp-idf/components/esp_adc/esp32s3/include -I/Users/helloworld/esp/esp-idf/components/esp_adc/deprecated/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_isp/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_cam/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_cam/interface -I/Users/helloworld/esp/esp-idf/components/esp_driver_cam/dvp/include -I/Users/helloworld/esp/esp-idf/components/esp_psram/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_jpeg/include -I/Users/helloworld/esp/esp-idf/components/esp_driver_ppa/include -I/Users/helloworld/esp/esp-idf/components/esp_eth/include -I/Users/helloworld/esp/esp-idf/components/esp_hid/include -I/Users/helloworld/esp/esp-idf/components/tcp_transport/include -I/Users/helloworld/esp/esp-idf/components/esp_http_client/include -I/Users/helloworld/esp/esp-idf/components/esp_http_server/include -I/Users/helloworld/esp/esp-idf/components/esp_https_ota/include -I/Users/helloworld/esp/esp-idf/components/esp_https_server/include -I/Users/helloworld/esp/esp-idf/components/esp_lcd/include -I/Users/helloworld/esp/esp-idf/components/esp_lcd/interface -I/Users/helloworld/esp/esp-idf/components/esp_lcd/rgb/include -I/Users/helloworld/esp/esp-idf/components/protobuf-c/protobuf-c -I/Users/helloworld/esp/esp-idf/components/protocomm/include/common -I/Users/helloworld/esp/esp-idf/components/protocomm/include/security -I/Users/helloworld/esp/esp-idf/components/protocomm/include/transports -I/Users/helloworld/esp/esp-idf/components/protocomm/include/crypto/srp6a -I/Users/helloworld/esp/esp-idf/components/protocomm/proto-c -I/Users/helloworld/esp/esp-idf/components/esp_local_ctrl/include -I/Users/helloworld/esp/esp-idf/components/espcoredump/include -I/Users/helloworld/esp/esp-idf/components/espcoredump/include/port/xtensa -I/Users/helloworld/esp/esp-idf/components/wear_levelling/include -I/Users/helloworld/esp/esp-idf/components/fatfs/diskio -I/Users/helloworld/esp/esp-idf/components/fatfs/src -I/Users/helloworld/esp/esp-idf/components/fatfs/vfs -I/Users/helloworld/esp/esp-idf/components/idf_test/include -I/Users/helloworld/esp/esp-idf/components/idf_test/include/esp32s3 -I/Users/helloworld/esp/esp-idf/components/ieee802154/include -I/Users/helloworld/esp/esp-idf/components/json/cJSON -I/Users/helloworld/esp/esp-idf/components/mqtt/esp-mqtt/include -I/Users/helloworld/esp/esp-idf/components/nvs_sec_provider/include -I/Users/helloworld/esp/esp-idf/components/perfmon/include -I/Users/helloworld/esp/esp-idf/components/rt/include -I/Users/helloworld/esp/esp-idf/components/spiffs/include -I/Users/helloworld/esp/esp-idf/components/touch_element/include -I/Users/helloworld/esp/esp-idf/components/usb/include -I/Users/helloworld/esp/esp-idf/components/wifi_provisioning/include -mlongcalls  -fno-builtin-memcpy -fno-builtin-memset -fno-builtin-bzero -fno-builtin-stpcpy -fno-builtin-strncpy -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror=all -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-error=extra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -Og -fno-shrink-wrap -fmacro-prefix-map=/Users/helloworld/esp/esp32-ble4.2-library=. -fmacro-prefix-map=/Users/helloworld/esp/esp-idf=/IDF -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -std=gnu17 -Wno-old-style-declaration -MD -MT esp-idf/main/CMakeFiles/__idf_main.dir/__/ble/ble.c.obj -MF esp-idf/main/CMakeFiles/__idf_main.dir/__/ble/ble.c.obj.d -o esp-idf/main/CMakeFiles/__idf_main.dir/__/ble/ble.c.obj -c /Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:96:8: error: unknown type name 'esp_ble_adv_data_t'
+   96 | static esp_ble_adv_data_t adv_data = {
+      |        ^~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:97:5: error: field name not in record or union initializer
+   97 |     .set_scan_rsp        = false,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:97:5: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:97:28: error: 'false' undeclared here (not in a function)
+   97 |     .set_scan_rsp        = false,
+      |                            ^~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:33:1: note: 'false' is defined in header '<stdbool.h>'; this is probably fixable by adding '#include <stdbool.h>'
+   32 | #include "ble.h"
+  +++ |+#include <stdbool.h>
+   33 | 
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:98:5: error: field name not in record or union initializer
+   98 |     .include_name        = true,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:98:5: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:98:28: error: 'true' undeclared here (not in a function)
+   98 |     .include_name        = true,
+      |                            ^~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:98:28: note: 'true' is defined in header '<stdbool.h>'; this is probably fixable by adding '#include <stdbool.h>'
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:98:28: warning: excess elements in scalar initializer
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:98:28: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:99:5: error: field name not in record or union initializer
+   99 |     .include_txpower     = true,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:99:5: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:99:28: warning: excess elements in scalar initializer
+   99 |     .include_txpower     = true,
+      |                            ^~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:99:28: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:100:5: error: field name not in record or union initializer
+  100 |     .min_interval        = 0x0006, //slave connection min interval, Time = min_interval * 1.25 msec
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:100:5: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:100:28: warning: excess elements in scalar initializer
+  100 |     .min_interval        = 0x0006, //slave connection min interval, Time = min_interval * 1.25 msec
+      |                            ^~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:100:28: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:101:5: error: field name not in record or union initializer
+  101 |     .max_interval        = 0x0010, //slave connection max interval, Time = max_interval * 1.25 msec
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:101:5: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:101:28: warning: excess elements in scalar initializer
+  101 |     .max_interval        = 0x0010, //slave connection max interval, Time = max_interval * 1.25 msec
+      |                            ^~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:101:28: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:102:5: error: field name not in record or union initializer
+  102 |     .appearance          = 0x00,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:102:5: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:102:28: warning: excess elements in scalar initializer
+  102 |     .appearance          = 0x00,
+      |                            ^~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:102:28: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:103:5: error: field name not in record or union initializer
+  103 |     .manufacturer_len    = 0,    //TEST_MANUFACTURER_DATA_LEN,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:103:5: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:103:28: warning: excess elements in scalar initializer
+  103 |     .manufacturer_len    = 0,    //TEST_MANUFACTURER_DATA_LEN,
+      |                            ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:103:28: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:104:5: error: field name not in record or union initializer
+  104 |     .p_manufacturer_data = NULL, //test_manufacturer,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:104:5: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:104:28: warning: excess elements in scalar initializer
+  104 |     .p_manufacturer_data = NULL, //test_manufacturer,
+      |                            ^~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:104:28: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:105:5: error: field name not in record or union initializer
+  105 |     .service_data_len    = 0,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:105:5: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:105:28: warning: excess elements in scalar initializer
+  105 |     .service_data_len    = 0,
+      |                            ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:105:28: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:106:5: error: field name not in record or union initializer
+  106 |     .p_service_data      = NULL,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:106:5: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:106:28: warning: excess elements in scalar initializer
+  106 |     .p_service_data      = NULL,
+      |                            ^~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:106:28: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:107:5: error: field name not in record or union initializer
+  107 |     .service_uuid_len    = sizeof(service_uuid),
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:107:5: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:107:28: warning: excess elements in scalar initializer
+  107 |     .service_uuid_len    = sizeof(service_uuid),
+      |                            ^~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:107:28: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:108:5: error: field name not in record or union initializer
+  108 |     .p_service_uuid      = service_uuid,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:108:5: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:108:28: warning: excess elements in scalar initializer
+  108 |     .p_service_uuid      = service_uuid,
+      |                            ^~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:108:28: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:109:5: error: field name not in record or union initializer
+  109 |     .flag = (ESP_BLE_ADV_FLAG_GEN_DISC | ESP_BLE_ADV_FLAG_BREDR_NOT_SPT),
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:109:5: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:109:14: error: 'ESP_BLE_ADV_FLAG_GEN_DISC' undeclared here (not in a function)
+  109 |     .flag = (ESP_BLE_ADV_FLAG_GEN_DISC | ESP_BLE_ADV_FLAG_BREDR_NOT_SPT),
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:109:42: error: 'ESP_BLE_ADV_FLAG_BREDR_NOT_SPT' undeclared here (not in a function)
+  109 |     .flag = (ESP_BLE_ADV_FLAG_GEN_DISC | ESP_BLE_ADV_FLAG_BREDR_NOT_SPT),
+      |                                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:109:13: warning: excess elements in scalar initializer
+  109 |     .flag = (ESP_BLE_ADV_FLAG_GEN_DISC | ESP_BLE_ADV_FLAG_BREDR_NOT_SPT),
+      |             ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:109:13: note: (near initialization for 'adv_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:113:8: error: unknown type name 'esp_ble_adv_data_t'
+  113 | static esp_ble_adv_data_t scan_rsp_data = {
+      |        ^~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:114:5: error: field name not in record or union initializer
+  114 |     .set_scan_rsp        = true,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:114:5: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:115:5: error: field name not in record or union initializer
+  115 |     .include_name        = true,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:115:5: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:115:28: warning: excess elements in scalar initializer
+  115 |     .include_name        = true,
+      |                            ^~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:115:28: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:116:5: error: field name not in record or union initializer
+  116 |     .include_txpower     = true,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:116:5: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:116:28: warning: excess elements in scalar initializer
+  116 |     .include_txpower     = true,
+      |                            ^~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:116:28: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:117:5: error: field name not in record or union initializer
+  117 |     .min_interval        = 0x0006,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:117:5: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:117:28: warning: excess elements in scalar initializer
+  117 |     .min_interval        = 0x0006,
+      |                            ^~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:117:28: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:118:5: error: field name not in record or union initializer
+  118 |     .max_interval        = 0x0010,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:118:5: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:118:28: warning: excess elements in scalar initializer
+  118 |     .max_interval        = 0x0010,
+      |                            ^~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:118:28: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:119:5: error: field name not in record or union initializer
+  119 |     .appearance          = 0x00,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:119:5: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:119:28: warning: excess elements in scalar initializer
+  119 |     .appearance          = 0x00,
+      |                            ^~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:119:28: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:120:5: error: field name not in record or union initializer
+  120 |     .manufacturer_len    = 0, //TEST_MANUFACTURER_DATA_LEN,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:120:5: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:120:28: warning: excess elements in scalar initializer
+  120 |     .manufacturer_len    = 0, //TEST_MANUFACTURER_DATA_LEN,
+      |                            ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:120:28: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:121:5: error: field name not in record or union initializer
+  121 |     .p_manufacturer_data = NULL, //&test_manufacturer[0],
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:121:5: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:121:28: warning: excess elements in scalar initializer
+  121 |     .p_manufacturer_data = NULL, //&test_manufacturer[0],
+      |                            ^~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:121:28: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:122:5: error: field name not in record or union initializer
+  122 |     .service_data_len    = 0,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:122:5: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:122:28: warning: excess elements in scalar initializer
+  122 |     .service_data_len    = 0,
+      |                            ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:122:28: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:123:5: error: field name not in record or union initializer
+  123 |     .p_service_data      = NULL,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:123:5: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:123:28: warning: excess elements in scalar initializer
+  123 |     .p_service_data      = NULL,
+      |                            ^~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:123:28: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:124:5: error: field name not in record or union initializer
+  124 |     .service_uuid_len    = sizeof(service_uuid),
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:124:5: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:124:28: warning: excess elements in scalar initializer
+  124 |     .service_uuid_len    = sizeof(service_uuid),
+      |                            ^~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:124:28: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:125:5: error: field name not in record or union initializer
+  125 |     .p_service_uuid      = service_uuid,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:125:5: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:125:28: warning: excess elements in scalar initializer
+  125 |     .p_service_uuid      = service_uuid,
+      |                            ^~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:125:28: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:126:5: error: field name not in record or union initializer
+  126 |     .flag = (ESP_BLE_ADV_FLAG_GEN_DISC | ESP_BLE_ADV_FLAG_BREDR_NOT_SPT),
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:126:5: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:126:13: warning: excess elements in scalar initializer
+  126 |     .flag = (ESP_BLE_ADV_FLAG_GEN_DISC | ESP_BLE_ADV_FLAG_BREDR_NOT_SPT),
+      |             ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:126:13: note: (near initialization for 'scan_rsp_data')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:130:8: error: unknown type name 'esp_ble_adv_params_t'
+  130 | static esp_ble_adv_params_t adv_params = {
+      |        ^~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:131:5: error: field name not in record or union initializer
+  131 |     .adv_int_min         = 0x20,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:131:5: note: (near initialization for 'adv_params')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:132:5: error: field name not in record or union initializer
+  132 |     .adv_int_max         = 0x40,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:132:5: note: (near initialization for 'adv_params')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:132:28: warning: excess elements in scalar initializer
+  132 |     .adv_int_max         = 0x40,
+      |                            ^~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:132:28: note: (near initialization for 'adv_params')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:133:5: error: field name not in record or union initializer
+  133 |     .adv_type            = ADV_TYPE_IND,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:133:5: note: (near initialization for 'adv_params')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:133:28: error: 'ADV_TYPE_IND' undeclared here (not in a function)
+  133 |     .adv_type            = ADV_TYPE_IND,
+      |                            ^~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:133:28: warning: excess elements in scalar initializer
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:133:28: note: (near initialization for 'adv_params')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:134:5: error: field name not in record or union initializer
+  134 |     .own_addr_type       = BLE_ADDR_TYPE_PUBLIC,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:134:5: note: (near initialization for 'adv_params')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:134:28: error: 'BLE_ADDR_TYPE_PUBLIC' undeclared here (not in a function)
+  134 |     .own_addr_type       = BLE_ADDR_TYPE_PUBLIC,
+      |                            ^~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:134:28: warning: excess elements in scalar initializer
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:134:28: note: (near initialization for 'adv_params')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:135:5: error: field name not in record or union initializer
+  135 |     .channel_map         = ADV_CHNL_ALL,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:135:5: note: (near initialization for 'adv_params')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:135:28: error: 'ADV_CHNL_ALL' undeclared here (not in a function)
+  135 |     .channel_map         = ADV_CHNL_ALL,
+      |                            ^~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:135:28: warning: excess elements in scalar initializer
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:135:28: note: (near initialization for 'adv_params')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:136:5: error: field name not in record or union initializer
+  136 |     .adv_filter_policy   = ADV_FILTER_ALLOW_SCAN_ANY_CON_ANY,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:136:5: note: (near initialization for 'adv_params')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:136:28: error: 'ADV_FILTER_ALLOW_SCAN_ANY_CON_ANY' undeclared here (not in a function)
+  136 |     .adv_filter_policy   = ADV_FILTER_ALLOW_SCAN_ANY_CON_ANY,
+      |                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:136:28: warning: excess elements in scalar initializer
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:136:28: note: (near initialization for 'adv_params')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:140:5: error: unknown type name 'esp_gatts_cb_t'
+  140 |     esp_gatts_cb_t gatts_cb;
+      |     ^~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:145:5: error: unknown type name 'esp_gatt_srvc_id_t'
+  145 |     esp_gatt_srvc_id_t service_id;
+      |     ^~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:147:5: error: unknown type name 'esp_bt_uuid_t'
+  147 |     esp_bt_uuid_t char_uuid;
+      |     ^~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:148:5: error: unknown type name 'esp_gatt_perm_t'
+  148 |     esp_gatt_perm_t perm;
+      |     ^~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:149:5: error: unknown type name 'esp_gatt_char_prop_t'
+  149 |     esp_gatt_char_prop_t property;
+      |     ^~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:151:5: error: unknown type name 'esp_bt_uuid_t'
+  151 |     esp_bt_uuid_t descr_uuid;
+      |     ^~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:154:41: error: unknown type name 'esp_gatts_cb_event_t'
+  154 | static void gatts_profile_event_handler(esp_gatts_cb_event_t event,
+      |                                         ^~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:155:41: error: unknown type name 'esp_gatt_if_t'
+  155 |                                         esp_gatt_if_t gatts_if, esp_ble_gatts_cb_param_t *param);
+      |                                         ^~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:155:65: error: unknown type name 'esp_ble_gatts_cb_param_t'
+  155 |                                         esp_gatt_if_t gatts_if, esp_ble_gatts_cb_param_t *param);
+      |                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:160:21: error: 'gatts_profile_event_handler' undeclared here (not in a function)
+  160 |         .gatts_cb = gatts_profile_event_handler,
+      |                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:161:21: error: 'ESP_GATT_IF_NONE' undeclared here (not in a function)
+  161 |         .gatts_if = ESP_GATT_IF_NONE,       /* Not get the gatt_if, so initial is ESP_GATT_IF_NONE */
+      |                     ^~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:171:54: error: 'ESP_GATT_UUID_PRI_SERVICE' undeclared here (not in a function)
+  171 | static const uint16_t primary_service_uuid         = ESP_GATT_UUID_PRI_SERVICE;
+      |                                                      ^~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:172:54: error: 'ESP_GATT_UUID_CHAR_DECLARE' undeclared here (not in a function)
+  172 | static const uint16_t character_declaration_uuid   = ESP_GATT_UUID_CHAR_DECLARE;
+      |                                                      ^~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:173:54: error: 'ESP_GATT_UUID_CHAR_CLIENT_CONFIG' undeclared here (not in a function)
+  173 | static const uint16_t character_client_config_uuid = ESP_GATT_UUID_CHAR_CLIENT_CONFIG;
+      |                                                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:174:55: error: 'ESP_GATT_CHAR_PROP_BIT_READ' undeclared here (not in a function)
+  174 | static const uint8_t char_prop_read                =  ESP_GATT_CHAR_PROP_BIT_READ;
+      |                                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:175:54: error: 'ESP_GATT_CHAR_PROP_BIT_WRITE' undeclared here (not in a function)
+  175 | static const uint8_t char_prop_write               = ESP_GATT_CHAR_PROP_BIT_WRITE;
+      |                                                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:176:115: error: 'ESP_GATT_CHAR_PROP_BIT_NOTIFY' undeclared here (not in a function)
+  176 | static const uint8_t char_prop_read_write_notify   = ESP_GATT_CHAR_PROP_BIT_WRITE | ESP_GATT_CHAR_PROP_BIT_READ | ESP_GATT_CHAR_PROP_BIT_NOTIFY;
+      |                                                                                                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:182:14: error: unknown type name 'esp_gatts_attr_db_t'
+  182 | static const esp_gatts_attr_db_t gatt_db[HRS_IDX_NB] =
+      |              ^~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:186:5: warning: braces around scalar initializer
+  186 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&primary_service_uuid, ESP_GATT_PERM_READ,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:186:5: note: (near initialization for 'gatt_db[0]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:186:5: warning: braces around scalar initializer
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:186:5: note: (near initialization for 'gatt_db[0]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:186:7: error: 'ESP_GATT_AUTO_RSP' undeclared here (not in a function)
+  186 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&primary_service_uuid, ESP_GATT_PERM_READ,
+      |       ^~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:186:5: warning: braces around scalar initializer
+  186 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&primary_service_uuid, ESP_GATT_PERM_READ,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:186:5: note: (near initialization for 'gatt_db[0]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:186:28: error: 'ESP_UUID_LEN_16' undeclared here (not in a function)
+  186 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&primary_service_uuid, ESP_GATT_PERM_READ,
+      |                            ^~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:186:45: warning: excess elements in scalar initializer
+  186 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&primary_service_uuid, ESP_GATT_PERM_READ,
+      |                                             ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:186:45: note: (near initialization for 'gatt_db[0]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:186:79: error: 'ESP_GATT_PERM_READ' undeclared here (not in a function)
+  186 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&primary_service_uuid, ESP_GATT_PERM_READ,
+      |                                                                               ^~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:186:79: warning: excess elements in scalar initializer
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:186:79: note: (near initialization for 'gatt_db[0]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:187:7: warning: excess elements in scalar initializer
+  187 |       sizeof(uint16_t), sizeof(GATTS_SERVICE_UUID_TEST), (uint8_t *)&GATTS_SERVICE_UUID_TEST}},
+      |       ^~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:187:7: note: (near initialization for 'gatt_db[0]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:187:25: warning: excess elements in scalar initializer
+  187 |       sizeof(uint16_t), sizeof(GATTS_SERVICE_UUID_TEST), (uint8_t *)&GATTS_SERVICE_UUID_TEST}},
+      |                         ^~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:187:25: note: (near initialization for 'gatt_db[0]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:187:58: warning: excess elements in scalar initializer
+  187 |       sizeof(uint16_t), sizeof(GATTS_SERVICE_UUID_TEST), (uint8_t *)&GATTS_SERVICE_UUID_TEST}},
+      |                                                          ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:187:58: note: (near initialization for 'gatt_db[0]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:186:27: warning: excess elements in scalar initializer
+  186 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&primary_service_uuid, ESP_GATT_PERM_READ,
+      |                           ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:186:27: note: (near initialization for 'gatt_db[0]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:195:5: warning: braces around scalar initializer
+  195 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&character_declaration_uuid, ESP_GATT_PERM_READ,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:195:5: note: (near initialization for 'gatt_db[1]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:195:5: warning: braces around scalar initializer
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:195:5: note: (near initialization for 'gatt_db[1]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:195:5: warning: braces around scalar initializer
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:195:5: note: (near initialization for 'gatt_db[1]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:195:45: warning: excess elements in scalar initializer
+  195 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&character_declaration_uuid, ESP_GATT_PERM_READ,
+      |                                             ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:195:45: note: (near initialization for 'gatt_db[1]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:195:85: warning: excess elements in scalar initializer
+  195 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&character_declaration_uuid, ESP_GATT_PERM_READ,
+      |                                                                                     ^~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:195:85: note: (near initialization for 'gatt_db[1]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:47:37: warning: excess elements in scalar initializer
+   47 | #define CHAR_DECLARATION_SIZE       (sizeof(uint8_t))
+      |                                     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:196:7: note: in expansion of macro 'CHAR_DECLARATION_SIZE'
+  196 |       CHAR_DECLARATION_SIZE, CHAR_DECLARATION_SIZE, (uint8_t *)&char_prop_read_write_notify}},
+      |       ^~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:47:37: note: (near initialization for 'gatt_db[1]')
+   47 | #define CHAR_DECLARATION_SIZE       (sizeof(uint8_t))
+      |                                     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:196:7: note: in expansion of macro 'CHAR_DECLARATION_SIZE'
+  196 |       CHAR_DECLARATION_SIZE, CHAR_DECLARATION_SIZE, (uint8_t *)&char_prop_read_write_notify}},
+      |       ^~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:47:37: warning: excess elements in scalar initializer
+   47 | #define CHAR_DECLARATION_SIZE       (sizeof(uint8_t))
+      |                                     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:196:30: note: in expansion of macro 'CHAR_DECLARATION_SIZE'
+  196 |       CHAR_DECLARATION_SIZE, CHAR_DECLARATION_SIZE, (uint8_t *)&char_prop_read_write_notify}},
+      |                              ^~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:47:37: note: (near initialization for 'gatt_db[1]')
+   47 | #define CHAR_DECLARATION_SIZE       (sizeof(uint8_t))
+      |                                     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:196:30: note: in expansion of macro 'CHAR_DECLARATION_SIZE'
+  196 |       CHAR_DECLARATION_SIZE, CHAR_DECLARATION_SIZE, (uint8_t *)&char_prop_read_write_notify}},
+      |                              ^~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:196:53: warning: excess elements in scalar initializer
+  196 |       CHAR_DECLARATION_SIZE, CHAR_DECLARATION_SIZE, (uint8_t *)&char_prop_read_write_notify}},
+      |                                                     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:196:53: note: (near initialization for 'gatt_db[1]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:195:27: warning: excess elements in scalar initializer
+  195 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&character_declaration_uuid, ESP_GATT_PERM_READ,
+      |                           ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:195:27: note: (near initialization for 'gatt_db[1]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:200:5: warning: braces around scalar initializer
+  200 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&GATTS_CHAR_UUID_TEST_A, ESP_GATT_PERM_READ | ESP_GATT_PERM_WRITE,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:200:5: note: (near initialization for 'gatt_db[2]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:200:5: warning: braces around scalar initializer
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:200:5: note: (near initialization for 'gatt_db[2]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:200:5: warning: braces around scalar initializer
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:200:5: note: (near initialization for 'gatt_db[2]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:200:45: warning: excess elements in scalar initializer
+  200 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&GATTS_CHAR_UUID_TEST_A, ESP_GATT_PERM_READ | ESP_GATT_PERM_WRITE,
+      |                                             ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:200:45: note: (near initialization for 'gatt_db[2]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:200:102: error: 'ESP_GATT_PERM_WRITE' undeclared here (not in a function)
+  200 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&GATTS_CHAR_UUID_TEST_A, ESP_GATT_PERM_READ | ESP_GATT_PERM_WRITE,
+      |                                                                                                      ^~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:200:81: warning: excess elements in scalar initializer
+  200 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&GATTS_CHAR_UUID_TEST_A, ESP_GATT_PERM_READ | ESP_GATT_PERM_WRITE,
+      |                                                                                 ^~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:200:81: note: (near initialization for 'gatt_db[2]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:45:37: warning: excess elements in scalar initializer
+   45 | #define GATTS_DEMO_CHAR_VAL_LEN_MAX 500
+      |                                     ^~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:201:7: note: in expansion of macro 'GATTS_DEMO_CHAR_VAL_LEN_MAX'
+  201 |       GATTS_DEMO_CHAR_VAL_LEN_MAX, sizeof(char_value), (uint8_t *)char_value}},
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:45:37: note: (near initialization for 'gatt_db[2]')
+   45 | #define GATTS_DEMO_CHAR_VAL_LEN_MAX 500
+      |                                     ^~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:201:7: note: in expansion of macro 'GATTS_DEMO_CHAR_VAL_LEN_MAX'
+  201 |       GATTS_DEMO_CHAR_VAL_LEN_MAX, sizeof(char_value), (uint8_t *)char_value}},
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:201:36: warning: excess elements in scalar initializer
+  201 |       GATTS_DEMO_CHAR_VAL_LEN_MAX, sizeof(char_value), (uint8_t *)char_value}},
+      |                                    ^~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:201:36: note: (near initialization for 'gatt_db[2]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:201:56: warning: excess elements in scalar initializer
+  201 |       GATTS_DEMO_CHAR_VAL_LEN_MAX, sizeof(char_value), (uint8_t *)char_value}},
+      |                                                        ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:201:56: note: (near initialization for 'gatt_db[2]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:200:27: warning: excess elements in scalar initializer
+  200 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&GATTS_CHAR_UUID_TEST_A, ESP_GATT_PERM_READ | ESP_GATT_PERM_WRITE,
+      |                           ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:200:27: note: (near initialization for 'gatt_db[2]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:205:5: warning: braces around scalar initializer
+  205 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&character_client_config_uuid, ESP_GATT_PERM_READ | ESP_GATT_PERM_WRITE,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:205:5: note: (near initialization for 'gatt_db[3]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:205:5: warning: braces around scalar initializer
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:205:5: note: (near initialization for 'gatt_db[3]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:205:5: warning: braces around scalar initializer
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:205:5: note: (near initialization for 'gatt_db[3]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:205:45: warning: excess elements in scalar initializer
+  205 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&character_client_config_uuid, ESP_GATT_PERM_READ | ESP_GATT_PERM_WRITE,
+      |                                             ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:205:45: note: (near initialization for 'gatt_db[3]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:205:87: warning: excess elements in scalar initializer
+  205 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&character_client_config_uuid, ESP_GATT_PERM_READ | ESP_GATT_PERM_WRITE,
+      |                                                                                       ^~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:205:87: note: (near initialization for 'gatt_db[3]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:206:7: warning: excess elements in scalar initializer
+  206 |       sizeof(uint16_t), sizeof(heart_measurement_ccc), (uint8_t *)heart_measurement_ccc}},
+      |       ^~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:206:7: note: (near initialization for 'gatt_db[3]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:206:25: warning: excess elements in scalar initializer
+  206 |       sizeof(uint16_t), sizeof(heart_measurement_ccc), (uint8_t *)heart_measurement_ccc}},
+      |                         ^~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:206:25: note: (near initialization for 'gatt_db[3]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:206:56: warning: excess elements in scalar initializer
+  206 |       sizeof(uint16_t), sizeof(heart_measurement_ccc), (uint8_t *)heart_measurement_ccc}},
+      |                                                        ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:206:56: note: (near initialization for 'gatt_db[3]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:205:27: warning: excess elements in scalar initializer
+  205 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&character_client_config_uuid, ESP_GATT_PERM_READ | ESP_GATT_PERM_WRITE,
+      |                           ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:205:27: note: (near initialization for 'gatt_db[3]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:214:5: warning: braces around scalar initializer
+  214 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&character_declaration_uuid, ESP_GATT_PERM_READ,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:214:5: note: (near initialization for 'gatt_db[4]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:214:5: warning: braces around scalar initializer
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:214:5: note: (near initialization for 'gatt_db[4]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:214:5: warning: braces around scalar initializer
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:214:5: note: (near initialization for 'gatt_db[4]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:214:45: warning: excess elements in scalar initializer
+  214 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&character_declaration_uuid, ESP_GATT_PERM_READ,
+      |                                             ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:214:45: note: (near initialization for 'gatt_db[4]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:214:85: warning: excess elements in scalar initializer
+  214 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&character_declaration_uuid, ESP_GATT_PERM_READ,
+      |                                                                                     ^~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:214:85: note: (near initialization for 'gatt_db[4]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:47:37: warning: excess elements in scalar initializer
+   47 | #define CHAR_DECLARATION_SIZE       (sizeof(uint8_t))
+      |                                     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:215:7: note: in expansion of macro 'CHAR_DECLARATION_SIZE'
+  215 |       CHAR_DECLARATION_SIZE, CHAR_DECLARATION_SIZE, (uint8_t *)&char_prop_read}},
+      |       ^~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:47:37: note: (near initialization for 'gatt_db[4]')
+   47 | #define CHAR_DECLARATION_SIZE       (sizeof(uint8_t))
+      |                                     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:215:7: note: in expansion of macro 'CHAR_DECLARATION_SIZE'
+  215 |       CHAR_DECLARATION_SIZE, CHAR_DECLARATION_SIZE, (uint8_t *)&char_prop_read}},
+      |       ^~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:47:37: warning: excess elements in scalar initializer
+   47 | #define CHAR_DECLARATION_SIZE       (sizeof(uint8_t))
+      |                                     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:215:30: note: in expansion of macro 'CHAR_DECLARATION_SIZE'
+  215 |       CHAR_DECLARATION_SIZE, CHAR_DECLARATION_SIZE, (uint8_t *)&char_prop_read}},
+      |                              ^~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:47:37: note: (near initialization for 'gatt_db[4]')
+   47 | #define CHAR_DECLARATION_SIZE       (sizeof(uint8_t))
+      |                                     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:215:30: note: in expansion of macro 'CHAR_DECLARATION_SIZE'
+  215 |       CHAR_DECLARATION_SIZE, CHAR_DECLARATION_SIZE, (uint8_t *)&char_prop_read}},
+      |                              ^~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:215:53: warning: excess elements in scalar initializer
+  215 |       CHAR_DECLARATION_SIZE, CHAR_DECLARATION_SIZE, (uint8_t *)&char_prop_read}},
+      |                                                     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:215:53: note: (near initialization for 'gatt_db[4]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:214:27: warning: excess elements in scalar initializer
+  214 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&character_declaration_uuid, ESP_GATT_PERM_READ,
+      |                           ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:214:27: note: (near initialization for 'gatt_db[4]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:219:5: warning: braces around scalar initializer
+  219 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&GATTS_CHAR_UUID_TEST_B, ESP_GATT_PERM_READ | ESP_GATT_PERM_WRITE,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:219:5: note: (near initialization for 'gatt_db[5]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:219:5: warning: braces around scalar initializer
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:219:5: note: (near initialization for 'gatt_db[5]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:219:5: warning: braces around scalar initializer
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:219:5: note: (near initialization for 'gatt_db[5]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:219:45: warning: excess elements in scalar initializer
+  219 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&GATTS_CHAR_UUID_TEST_B, ESP_GATT_PERM_READ | ESP_GATT_PERM_WRITE,
+      |                                             ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:219:45: note: (near initialization for 'gatt_db[5]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:219:81: warning: excess elements in scalar initializer
+  219 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&GATTS_CHAR_UUID_TEST_B, ESP_GATT_PERM_READ | ESP_GATT_PERM_WRITE,
+      |                                                                                 ^~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:219:81: note: (near initialization for 'gatt_db[5]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:45:37: warning: excess elements in scalar initializer
+   45 | #define GATTS_DEMO_CHAR_VAL_LEN_MAX 500
+      |                                     ^~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:220:7: note: in expansion of macro 'GATTS_DEMO_CHAR_VAL_LEN_MAX'
+  220 |       GATTS_DEMO_CHAR_VAL_LEN_MAX, sizeof(char_value), (uint8_t *)char_value}},
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:45:37: note: (near initialization for 'gatt_db[5]')
+   45 | #define GATTS_DEMO_CHAR_VAL_LEN_MAX 500
+      |                                     ^~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:220:7: note: in expansion of macro 'GATTS_DEMO_CHAR_VAL_LEN_MAX'
+  220 |       GATTS_DEMO_CHAR_VAL_LEN_MAX, sizeof(char_value), (uint8_t *)char_value}},
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:220:36: warning: excess elements in scalar initializer
+  220 |       GATTS_DEMO_CHAR_VAL_LEN_MAX, sizeof(char_value), (uint8_t *)char_value}},
+      |                                    ^~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:220:36: note: (near initialization for 'gatt_db[5]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:220:56: warning: excess elements in scalar initializer
+  220 |       GATTS_DEMO_CHAR_VAL_LEN_MAX, sizeof(char_value), (uint8_t *)char_value}},
+      |                                                        ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:220:56: note: (near initialization for 'gatt_db[5]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:219:27: warning: excess elements in scalar initializer
+  219 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&GATTS_CHAR_UUID_TEST_B, ESP_GATT_PERM_READ | ESP_GATT_PERM_WRITE,
+      |                           ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:219:27: note: (near initialization for 'gatt_db[5]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:229:5: warning: braces around scalar initializer
+  229 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&character_declaration_uuid, ESP_GATT_PERM_READ,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:229:5: note: (near initialization for 'gatt_db[6]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:229:5: warning: braces around scalar initializer
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:229:5: note: (near initialization for 'gatt_db[6]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:229:5: warning: braces around scalar initializer
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:229:5: note: (near initialization for 'gatt_db[6]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:229:45: warning: excess elements in scalar initializer
+  229 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&character_declaration_uuid, ESP_GATT_PERM_READ,
+      |                                             ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:229:45: note: (near initialization for 'gatt_db[6]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:229:85: warning: excess elements in scalar initializer
+  229 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&character_declaration_uuid, ESP_GATT_PERM_READ,
+      |                                                                                     ^~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:229:85: note: (near initialization for 'gatt_db[6]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:47:37: warning: excess elements in scalar initializer
+   47 | #define CHAR_DECLARATION_SIZE       (sizeof(uint8_t))
+      |                                     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:230:7: note: in expansion of macro 'CHAR_DECLARATION_SIZE'
+  230 |       CHAR_DECLARATION_SIZE, CHAR_DECLARATION_SIZE, (uint8_t *)&char_prop_write}},
+      |       ^~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:47:37: note: (near initialization for 'gatt_db[6]')
+   47 | #define CHAR_DECLARATION_SIZE       (sizeof(uint8_t))
+      |                                     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:230:7: note: in expansion of macro 'CHAR_DECLARATION_SIZE'
+  230 |       CHAR_DECLARATION_SIZE, CHAR_DECLARATION_SIZE, (uint8_t *)&char_prop_write}},
+      |       ^~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:47:37: warning: excess elements in scalar initializer
+   47 | #define CHAR_DECLARATION_SIZE       (sizeof(uint8_t))
+      |                                     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:230:30: note: in expansion of macro 'CHAR_DECLARATION_SIZE'
+  230 |       CHAR_DECLARATION_SIZE, CHAR_DECLARATION_SIZE, (uint8_t *)&char_prop_write}},
+      |                              ^~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:47:37: note: (near initialization for 'gatt_db[6]')
+   47 | #define CHAR_DECLARATION_SIZE       (sizeof(uint8_t))
+      |                                     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:230:30: note: in expansion of macro 'CHAR_DECLARATION_SIZE'
+  230 |       CHAR_DECLARATION_SIZE, CHAR_DECLARATION_SIZE, (uint8_t *)&char_prop_write}},
+      |                              ^~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:230:53: warning: excess elements in scalar initializer
+  230 |       CHAR_DECLARATION_SIZE, CHAR_DECLARATION_SIZE, (uint8_t *)&char_prop_write}},
+      |                                                     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:230:53: note: (near initialization for 'gatt_db[6]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:229:27: warning: excess elements in scalar initializer
+  229 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&character_declaration_uuid, ESP_GATT_PERM_READ,
+      |                           ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:229:27: note: (near initialization for 'gatt_db[6]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:234:5: warning: braces around scalar initializer
+  234 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&GATTS_CHAR_UUID_TEST_C, ESP_GATT_PERM_READ | ESP_GATT_PERM_WRITE,
+      |     ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:234:5: note: (near initialization for 'gatt_db[7]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:234:5: warning: braces around scalar initializer
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:234:5: note: (near initialization for 'gatt_db[7]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:234:5: warning: braces around scalar initializer
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:234:5: note: (near initialization for 'gatt_db[7]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:234:45: warning: excess elements in scalar initializer
+  234 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&GATTS_CHAR_UUID_TEST_C, ESP_GATT_PERM_READ | ESP_GATT_PERM_WRITE,
+      |                                             ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:234:45: note: (near initialization for 'gatt_db[7]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:234:81: warning: excess elements in scalar initializer
+  234 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&GATTS_CHAR_UUID_TEST_C, ESP_GATT_PERM_READ | ESP_GATT_PERM_WRITE,
+      |                                                                                 ^~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:234:81: note: (near initialization for 'gatt_db[7]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:45:37: warning: excess elements in scalar initializer
+   45 | #define GATTS_DEMO_CHAR_VAL_LEN_MAX 500
+      |                                     ^~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:235:7: note: in expansion of macro 'GATTS_DEMO_CHAR_VAL_LEN_MAX'
+  235 |       GATTS_DEMO_CHAR_VAL_LEN_MAX, sizeof(char_value), (uint8_t *)char_value}},
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:45:37: note: (near initialization for 'gatt_db[7]')
+   45 | #define GATTS_DEMO_CHAR_VAL_LEN_MAX 500
+      |                                     ^~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:235:7: note: in expansion of macro 'GATTS_DEMO_CHAR_VAL_LEN_MAX'
+  235 |       GATTS_DEMO_CHAR_VAL_LEN_MAX, sizeof(char_value), (uint8_t *)char_value}},
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:235:36: warning: excess elements in scalar initializer
+  235 |       GATTS_DEMO_CHAR_VAL_LEN_MAX, sizeof(char_value), (uint8_t *)char_value}},
+      |                                    ^~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:235:36: note: (near initialization for 'gatt_db[7]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:235:56: warning: excess elements in scalar initializer
+  235 |       GATTS_DEMO_CHAR_VAL_LEN_MAX, sizeof(char_value), (uint8_t *)char_value}},
+      |                                                        ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:235:56: note: (near initialization for 'gatt_db[7]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:234:27: warning: excess elements in scalar initializer
+  234 |     {{ESP_GATT_AUTO_RSP}, {ESP_UUID_LEN_16, (uint8_t *)&GATTS_CHAR_UUID_TEST_C, ESP_GATT_PERM_READ | ESP_GATT_PERM_WRITE,
+      |                           ^
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:234:27: note: (near initialization for 'gatt_db[7]')
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:239:31: error: unknown type name 'esp_gap_ble_cb_event_t'
+  239 | static void gap_event_handler(esp_gap_ble_cb_event_t event, esp_ble_gap_cb_param_t *param)
+      |                               ^~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:239:61: error: unknown type name 'esp_ble_gap_cb_param_t'
+  239 | static void gap_event_handler(esp_gap_ble_cb_event_t event, esp_ble_gap_cb_param_t *param)
+      |                                                             ^~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:297:38: error: unknown type name 'esp_gatt_if_t'
+  297 | void example_prepare_write_event_env(esp_gatt_if_t gatts_if, prepare_type_env_t *prepare_write_env, esp_ble_gatts_cb_param_t *param)
+      |                                      ^~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:297:101: error: unknown type name 'esp_ble_gatts_cb_param_t'
+  297 | void example_prepare_write_event_env(esp_gatt_if_t gatts_if, prepare_type_env_t *prepare_write_env, esp_ble_gatts_cb_param_t *param)
+      |                                                                                                     ^~~~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:344:74: error: unknown type name 'esp_ble_gatts_cb_param_t'
+  344 | void example_exec_write_event_env(prepare_type_env_t *prepare_write_env, esp_ble_gatts_cb_param_t *param){
+      |                                                                          ^~~~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:357:41: error: unknown type name 'esp_gatts_cb_event_t'
+  357 | static void gatts_profile_event_handler(esp_gatts_cb_event_t event, esp_gatt_if_t gatts_if, esp_ble_gatts_cb_param_t *param)
+      |                                         ^~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:357:69: error: unknown type name 'esp_gatt_if_t'
+  357 | static void gatts_profile_event_handler(esp_gatts_cb_event_t event, esp_gatt_if_t gatts_if, esp_ble_gatts_cb_param_t *param)
+      |                                                                     ^~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:357:93: error: unknown type name 'esp_ble_gatts_cb_param_t'
+  357 | static void gatts_profile_event_handler(esp_gatts_cb_event_t event, esp_gatt_if_t gatts_if, esp_ble_gatts_cb_param_t *param)
+      |                                                                                             ^~~~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:529:33: error: unknown type name 'esp_gatts_cb_event_t'
+  529 | static void gatts_event_handler(esp_gatts_cb_event_t event, esp_gatt_if_t gatts_if, esp_ble_gatts_cb_param_t *param)
+      |                                 ^~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:529:61: error: unknown type name 'esp_gatt_if_t'
+  529 | static void gatts_event_handler(esp_gatts_cb_event_t event, esp_gatt_if_t gatts_if, esp_ble_gatts_cb_param_t *param)
+      |                                                             ^~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:529:85: error: unknown type name 'esp_ble_gatts_cb_param_t'
+  529 | static void gatts_event_handler(esp_gatts_cb_event_t event, esp_gatt_if_t gatts_if, esp_ble_gatts_cb_param_t *param)
+      |                                                                                     ^~~~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:182:34: error: 'gatt_db' defined but not used [-Werror=unused-const-variable=]
+  182 | static const esp_gatts_attr_db_t gatt_db[HRS_IDX_NB] =
+      |                                  ^~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:158:34: warning: 'heart_rate_profile_tab' defined but not used [-Wunused-variable]
+  158 | static struct gatts_profile_inst heart_rate_profile_tab[PROFILE_NUM] = {
+      |                                  ^~~~~~~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:130:29: warning: 'adv_params' defined but not used [-Wunused-variable]
+  130 | static esp_ble_adv_params_t adv_params = {
+      |                             ^~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:113:27: warning: 'scan_rsp_data' defined but not used [-Wunused-variable]
+  113 | static esp_ble_adv_data_t scan_rsp_data = {
+      |                           ^~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:96:27: warning: 'adv_data' defined but not used [-Wunused-variable]
+   96 | static esp_ble_adv_data_t adv_data = {
+      |                           ^~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:63:27: warning: 'prepare_write_env' defined but not used [-Wunused-variable]
+   63 | static prepare_type_env_t prepare_write_env;
+      |                           ^~~~~~~~~~~~~~~~~
+/Users/helloworld/esp/esp32-ble4.2-library/ble/ble.c:52:16: warning: 'adv_config_done' defined but not used [-Wunused-variable]
+   52 | static uint8_t adv_config_done       = 0;
+      |                ^~~~~~~~~~~~~~~
+cc1: some warnings being treated as errors
+ninja: build stopped: subcommand failed.
