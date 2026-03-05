@@ -1,2 +1,4 @@
-idf_component_register(SRCS "gatts_table_creat_demo.c"
-                    INCLUDE_DIRS ".")
+idf_component_register(
+    SRCS "main.c" "../ble/ble.c"
+    INCLUDE_DIRS "." "../ble"
+)
